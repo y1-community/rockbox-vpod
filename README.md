@@ -6,7 +6,7 @@ Rockbox 4.0 is iPod classic firmware. vPod lets it run on your Innioasis Y2.
 
 - Small site: https://y1-community.github.io/rockbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/rockbox-vpod/releases/tag/4.0
-- SHA-256 of `rom_y2.zip`: `18fa0de29b16f00a7da83a4bb154312aa471ef8ec005950685591a76fab5fbd1`
+- SHA-256 of `rom_y2.zip`: `7602e6520dbda8297a77cffe38219095cdeab2e59a588d465d54e96a591bed3c`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it: https://ryan-specter.github.io/y2linux-vpod/get/
 
