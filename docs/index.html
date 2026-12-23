@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rockbox on an Innioasis Y2</title>
-<meta name="description" content="Rockbox 4.0 is iPod classic firmware. vPod lets it run on your Innioasis Y2. Preview development build for the Innioasis Y2.">
+<title>Rockbox on the Innioasis Y2 with the vPod iPod Classic emulator</title>
+<meta name="description" content="Rockbox is open iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Y2 atop Iridium, the Linux distribution forked from Y2Linux.">
+<link rel="canonical" href="https://y1-community.github.io/rockbox-vpod/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Iridium and vPod">
+<meta property="og:title" content="Rockbox on the Innioasis Y2 with the vPod iPod Classic emulator">
+<meta property="og:description" content="Rockbox is open iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Y2 atop Iridium, the Linux distribution forked from Y2Linux.">
+<meta property="og:url" content="https://y1-community.github.io/rockbox-vpod/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rockbox on the Innioasis Y2 with the vPod iPod Classic emulator">
+<meta name="twitter:description" content="Rockbox is open iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Y2 atop Iridium, the Linux distribution forked from Y2Linux.">
 <link rel="stylesheet" href="assets/mini.css">
 </head>
 <body style="--c:var(--orange)">
@@ -16,8 +25,9 @@
 <section class="hero"><div class="wrap">
 <p class="kicker">Rockbox / iPod classic firmware for the Innioasis Y2</p>
 <h1>Your iPod, your rules.</h1>
-<p class="lead">Rockbox 4.0 is iPod classic firmware. vPod lets it run on your Innioasis Y2.</p>
+<p class="lead">Rockbox 4.0 is iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Innioasis Y2 on top of Iridium, the Linux distribution forked from Y2Linux.</p>
 <p class="body">Rockbox gives you folders, FLAC and Ogg, plugins and themes. This is the Rockbox 6G build made for iPod classic hardware, carried to your Y2 by vPod and Iridium.</p>
+<p class="small"><strong>What is vPod?</strong> vPod is an iPod Classic emulator: an iPod emulator for the Innioasis Y2. <strong>What is Iridium?</strong> Iridium is the Linux distribution forked from <a href="https://github.com/SchulzCode/Y2Linux">Y2Linux</a> that runs it on the Innioasis Y2. <a href="https://ryan-specter.github.io/y2linux-vpod/how-it-was-built/">Read the technical story for developers</a>.</p>
 <p class="actions"><a class="btn" href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0">Preview release</a><a class="btn" href="https://github.com/ryan-specter/y2linux-vpod/issues/new">Report issues</a><a class="btn" href="https://ryan-specter.github.io/y2linux-vpod/get/#preview">All preview builds</a><a class="btn" href="#get-it">Get it in Innioasis Updater</a></p>
 <p class="small">Preview development build. Not a finished public release. Innioasis Updater entry: coming soon. Discord: <a href="https://discord.gg/zHrT2zrcek">Innioasis / Timmkoo mod community</a>.</p>
 </div></section>
@@ -25,7 +35,7 @@
 <section class="updater" id="get-it"><div class="wrap two">
 <div><p class="kicker">iPod classic firmware on your Y2</p><h2>Get it in Innioasis&nbsp;Updater.</h2></div>
 <div>
-<p><strong>This is iPod classic firmware.</strong> Rockbox is made for iPod classic hardware. vPod lets it run on your Innioasis Y2, and Innioasis Updater installs it for you.</p>
+<p><strong>This is iPod classic firmware.</strong> Rockbox is made for iPod classic hardware. vPod is the iPod Classic emulator that runs it on your Innioasis Y2, on top of Iridium, the Linux distribution forked from Y2Linux. Innioasis Updater installs it for you.</p>
 <p><strong>Flash first. Then the card.</strong> Installing Rockbox writes the player and leaves the microSD card as it is. Put the card in if it is out, then follow the questions. A new card is wiped and repartitioned for vPod on that first start. Copy your music and files off the card first. A card that already holds a vPod is kept as it is. Select is Choose a Network. Menu is Don't connect.</p>
 <p class="small">When the Updater entry opens:</p>
 <ol><li>Connect your Y2 to your computer and open <strong>Innioasis Updater</strong>.</li>
@@ -49,15 +59,16 @@
 <div>
 <p>Preview package. Hardware rows are not all complete for this exact build. Rockbox expects a Windows (FAT32) format card. The project website lists what is verified.</p>
 <p class="actions"><a class="btn" href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0">Open the Rockbox 4.0 release</a> <a class="btn" href="https://github.com/ryan-specter/y2linux-vpod/issues/new">Report issues</a> <a class="btn" href="https://ryan-specter.github.io/y2linux-vpod/get/#preview">All preview builds</a></p>
-<p class="small">File: <code>rom_y2.zip</code>. SHA-256: <code>7602e6520dbda8297a77cffe38219095cdeab2e59a588d465d54e96a591bed3c</code>. Back up your music and card first. The flash writes the player and leaves the card as it is. On the first start, put the card in if it is out, then follow the questions. Select is Choose a Network. Menu is Don't connect. If it offers newer software, Menu is Use this version. A new card is wiped and repartitioned for vPod so your iPod gets its own partition. Later, Settings, Reset, Set up again runs those questions and keeps the music.</p>
+<p class="small">File: <code>rom_y2.zip</code>. SHA-256: <code>b8dfbc321097a248395c617e1e3ecb3b671414341f0a238416948edd99f500f5</code>. Back up your music and card first. The flash writes the player and leaves the card as it is. On the first start, put the card in if it is out, then follow the questions. Select is Choose a Network. Menu is Don't connect. If it offers newer software, Menu is Use this version. A new card is wiped and repartitioned for vPod so your iPod gets its own partition. Later, Settings, Reset, Set up again runs those questions and keeps the music.</p>
 <p class="small">Discord: <a href="https://discord.gg/zHrT2zrcek">Innioasis / Timmkoo mod community</a>. <a href="https://ryan-specter.github.io/y2linux-vpod/get/#updater">Read the full Innioasis Updater steps on the main site</a>.</p>
 </div>
 </div></section>
 </main>
 <footer><div class="wrap">
 <p><strong><a href="https://ryan-specter.github.io/y2linux-vpod/">Iridium and vPod</a></strong></p>
+<p><strong>vPod is an iPod Classic emulator: an iPod emulator for the Innioasis Y2.</strong> Iridium is the Linux distribution, forked from <a href="https://github.com/SchulzCode/Y2Linux">Y2Linux</a>, that runs it on the Innioasis Y2.</p>
 <p>Built by <a href="https://ko-fi.com/teamslide">Ryan Specter</a> with agentic development tools Claude, Antigravity, Freebuff and Grok Build. Rockbox is made by the Rockbox contributors at <a href="https://www.rockbox.org">rockbox.org</a>.</p>
-<p><a href="https://github.com/y1-community/rockbox-vpod">Repository</a> / <a href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0">Preview release</a> / <a href="https://ryan-specter.github.io/y2linux-vpod/get/">How to get it</a> / <a href="https://ryan-specter.github.io/y2linux-vpod/repriseos/extensions/">Extensions</a> / <a href="https://ko-fi.com/teamslide">Support on Ko-fi</a></p>
+<p><a href="https://github.com/y1-community/rockbox-vpod">Repository</a> / <a href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0">Preview release</a> / <a href="https://ryan-specter.github.io/y2linux-vpod/get/">How to get it</a> / <a href="https://ryan-specter.github.io/y2linux-vpod/repriseos/extensions/">Extensions</a> / <a href="https://ryan-specter.github.io/y2linux-vpod/how-it-was-built/">How it was made for developers</a> / <a href="https://ko-fi.com/teamslide">Support on Ko-fi</a></p>
 </div></footer>
 </body>
 </html>
