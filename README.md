@@ -6,7 +6,7 @@ Rockbox 4.0 is iPod classic firmware. vPod lets it run on your Innioasis Y2.
 
 - Small site: https://y1-community.github.io/rockbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/rockbox-vpod/releases/tag/4.0
-- SHA-256 of `rom_y2.zip`: `a831ffc84557e05b708fde8763b5665c944931f98e203b1780104a0f93d142cd`
+- SHA-256 of `rom_y2.zip`: `18fa0de29b16f00a7da83a4bb154312aa471ef8ec005950685591a76fab5fbd1`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it: https://ryan-specter.github.io/y2linux-vpod/get/
 
@@ -17,8 +17,11 @@ Rockbox 4.0 is iPod classic firmware. vPod lets it run on your Innioasis Y2.
 1. Connect your Y2 to your computer and open Innioasis Updater.
 2. Choose Rockbox in the firmware list for Y2.
 3. Click Install and leave the cable alone until the player finishes.
+4. Put the microSD card in if it is out, then follow the first-start questions. Select is Choose a Network. Menu is Don't connect. If it offers newer software, Menu is Use this version. A failed download offers Try Again.
 
 **Coming Soon in Innioasis Updater.** Innioasis Updater releases are coming soon. Preview development builds for testers are in the release above. They are not the public Updater release yet.
+
+**Flash first. Then the card.** Installing Rockbox writes the player and leaves the card as it is. A new card is wiped and repartitioned for vPod on the first start. Back up your music and files first. To run the questions again later, open Iridium Settings, Reset, Set up again. That keeps the music.
 
 ## What is inside
 
