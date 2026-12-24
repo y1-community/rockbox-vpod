@@ -6,7 +6,7 @@ Rockbox 4.0 is iPod classic firmware and the most feature-complete and stable Ro
 
 - Small site: https://y1-community.github.io/rockbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/rockbox-vpod/releases/tag/4.0
-- SHA-256 of `rom_y2.zip`: `a576a1a6f5df7b1c59da64430f611fb777a4396a030ffdb07150ee165ff80cf9`
+- SHA-256 of `rom_y2.zip`: `cb85c848d6ac2034df4b4a620ab6031e9b221ecb6248f526e85f94ae33ee690b`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -31,6 +31,8 @@ Rockbox 4.0 is iPod classic firmware and the most feature-complete and stable Ro
 **Bluetooth and Wi-Fi add-ons are a work in progress.** On Rockbox and its forks, the Bluetooth and Wi-Fi add-ons are preview versions. They can change, and not every build carries every part yet.
 
 **Bluetooth, Wi-Fi and Audio Output settings are always close.** Hold **Menu/Back** and **Select/OK** together at any time, on any screen, on any firmware: iPod classic, RepriseOS, Rockbox, PodBox or RockPod. The Quick Menu opens over what you are doing. Turn the wheel to Bluetooth, Wi-Fi or Audio Output, press Select/OK to open it, then press Menu/Back to close the menu and go back. Your music keeps playing.
+
+**Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
 
 ## What is inside
 
