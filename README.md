@@ -6,7 +6,7 @@ Rockbox 4.0 is iPod classic firmware. vPod, the iPod Classic emulator, runs it o
 
 - Small site: https://y1-community.github.io/rockbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/rockbox-vpod/releases/tag/4.0
-- SHA-256 of `rom_y2.zip`: `52440beefa2610fedca36c51b9c2727717ee3ea8687829300c71f224cb2b2729`
+- SHA-256 of `rom_y2.zip`: `725fda8d4727e870e617079c9ecfc756c3a02cba1bf6db44a0a4e5b0928543d7`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
