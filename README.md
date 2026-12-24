@@ -1,12 +1,12 @@
 # Rockbox on the Innioasis Y2 with the vPod iPod Classic emulator
 
-Rockbox 4.0 is iPod classic firmware. vPod, the iPod Classic emulator, runs it on the Innioasis Y2 on top of Iridium, the Linux distribution forked from Y2Linux.
+Rockbox 4.0 is iPod classic firmware and the most feature-complete and stable Rockbox port for the Innioasis Y2, because it runs the stable iPod Classic Rockbox firmware itself. vPod, the iPod Classic emulator, runs it on the Y2 on top of Iridium, the Linux distribution forked from Y2Linux.
 
 **Preview development build. Not a finished public release. Innioasis Updater entry: coming soon.**
 
 - Small site: https://y1-community.github.io/rockbox-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/rockbox-vpod/releases/tag/4.0
-- SHA-256 of `rom_y2.zip`: `725fda8d4727e870e617079c9ecfc756c3a02cba1bf6db44a0a4e5b0928543d7`
+- SHA-256 of `rom_y2.zip`: `a576a1a6f5df7b1c59da64430f611fb777a4396a030ffdb07150ee165ff80cf9`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
@@ -29,6 +29,7 @@ Rockbox 4.0 is iPod classic firmware. vPod, the iPod Classic emulator, runs it o
 ## What is inside
 
 - Rockbox 4.0 for iPod classic 6G, run by vPod on the Y2.
+- The most feature-complete and stable Rockbox port for the Y2, built on the stable iPod Classic Rockbox firmware.
 - Iridium and vPod support underneath.
 - Rockbox plugins and themes, with the limits listed in the release notes.
 
@@ -68,7 +69,7 @@ The builder reads every firmware payload from the tree or the fetched inputs: th
 - Firmware-specific behaviour belongs in that firmware project, or in an ordinary extension/addon using the documented Linux bridge (`docs/IRIDIUM-REPRISE-BRIDGE.md` for RepriseOS, the Rockbox plugin API for Rockbox forks). The host does not patch a firmware's core.
 - Keep all bundled extensions and addons at the same latest revision in every flavour. A fix for one firmware must be checked against the others before release.
 - Official RepriseOS extensions come from the same catalog the RepriseOS Installer desktop app reads (`https://raw.githubusercontent.com/RepriseOS/extensions/catalog/catalog-v2.json`). Homebrew apps and games come from the same homebrew catalog the desktop app reads (`https://raw.githubusercontent.com/RepriseOS/homebrew/catalog/catalog-v1.json`). Our own extensions are packaged in `repriseOS-extensions/packages/` in this tree (primary) and the `y1-community/y2linux-vpod` mirror; they are not in either official catalog.
-- An extension release may carry a Linux payload (a rootfs tar.gz) for programs, scripts and dependencies. It self-stages with the extension, restores after a rootfs update and backs up replaced files. Rockbox add-ons are copied into every `.rockbox` and `.rockbox-*` profile on the card and internal disk copy, so any Rockbox fork receives them.
+- An extension release may carry a Linux payload (a rootfs tar.gz) for programs, scripts and dependencies. It self-stages with the extension, restores after a rootfs update and backs up replaced files. Rockbox add-ons are staged into each `.rockbox` profile that has a plugin loader (native plugins when the build's plugin ABI matches Rockbox 4.0, otherwise generated hypercall plugins). PodBox 26.12.19 has no plugin loader, so its host menu is reachable with Menu + Select only.
 - Get More > Update Extensions (RepriseOS), Iridium Get More and the Quick Menu update every installed extension, Linux payload and Rockbox add-on. The backend is `iridium-install --update-all` (bridge op 40 and runner op 40).
 - Click-wheel game zips download from `games/clickwheel-games` in [ryan-specter/y2linux-vpod](https://github.com/ryan-specter/y2linux-vpod), with [y1-community/y2linux-vpod](https://github.com/y1-community/y2linux-vpod) as the fallback.
 - Report issues and open pull requests in the main project; a flavour repo only carries its release asset, site and this README. Full extension, payload, Rockbox add-on and release docs are in `docs/EXTENSIONS.md`, `docs/EXPERIENCES.md` and `docs/PREVIEW.md` in the main tree, and on the [developer page](https://ryan-specter.github.io/y2linux-vpod/developers/).
@@ -76,7 +77,7 @@ The builder reads every firmware payload from the tree or the fetched inputs: th
 
 ## Status
 
-Preview package. Hardware rows are not all complete for this exact build. Rockbox expects a Windows (FAT32) format card. The project website lists what is verified.
+Preview package built from the stable Rockbox 4.0 iPod Classic 6G firmware. Hardware rows are not all complete for this exact build. Rockbox expects a Windows (FAT32) format card. The project website lists what is verified.
 
 Rockbox is made by the Rockbox contributors at <a href="https://www.rockbox.org">rockbox.org</a>.
 
