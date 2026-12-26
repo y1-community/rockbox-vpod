@@ -33,9 +33,11 @@ Rockbox 4.0 is iPod classic firmware and the most feature-complete and stable Ro
 **Bluetooth, Wi-Fi and Audio Output settings are always close.** Hold **Menu/Back** and **Select/OK** together at any time, on any screen, on any firmware: iPod classic, RepriseOS, Rockbox, PodBox or RockPod. The Quick Menu opens over what you are doing. Turn the wheel to Bluetooth, Wi-Fi or Audio Output, press Select/OK to open it, then press Menu/Back to close the menu and go back. Your music keeps playing.
 
 **Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
+
+FM radio and voice recording are not supported yet. See [what is not built yet](https://ryan-specter.github.io/y2linux-vpod/ipod-classic/#not-yet).
 ## Video
 
-**Rockbox 4.0 plays MPEG-1 video with picture and sound.** Hold Previous to rewind and Next to fast-forward, then let go to carry on. The player’s own on-screen display shows the time and volume. This passed on our test bench with Rockbox 4.0; it has not been measured on the Y2 yet, and software decoding is slow on the bench. See [What works tonight](https://ryan-specter.github.io/y2linux-vpod/progress/).
+**Rockbox 4.0 plays MPEG-1 video with picture and sound.** Hold Previous to rewind and Next to fast-forward, then let go to carry on. The player’s own on-screen display shows the time and volume. This passed on our test bench with Rockbox 4.0; it has not been measured on the Y2 yet, and software decoding is slow on the bench. See [What works so far](https://ryan-specter.github.io/y2linux-vpod/progress/#limits).
 
 ## What is inside
 
